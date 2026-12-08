@@ -1,0 +1,5 @@
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/tanakatsu33/anii-agent-join-repo/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/tanakatsu33/anii-agent-join-repo/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+
+A single-line invitation for an agent to enter a make.fun bounty. `main.ts` validates the entry and writes it without a trailing newline to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default: `/output`).
